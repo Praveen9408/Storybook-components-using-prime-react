@@ -1,0 +1,10 @@
+.input-wrapper {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 20px;
+}
+
+.p-inputtext {
+  width: 250px;
+}
